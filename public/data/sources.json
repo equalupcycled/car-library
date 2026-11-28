@@ -1,0 +1,62 @@
+[
+ {
+  "code": "EPA",
+  "name": "EPA / DOE fueleconomy.gov vehicles.csv",
+  "url": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip",
+  "notes": "All EPA fuel-economy-certified light-duty vehicles sold in the US, MY1984+. Provides trims/variants, engine, transmission, drive, EPA size class."
+ },
+ {
+  "code": "VPIC",
+  "name": "NHTSA vPIC API GetModelsForMakeYear",
+  "url": "https://vpic.nhtsa.dot.gov/api/",
+  "notes": "NHTSA Product Information Catalog (VIN decoding data), queried per make/model-year/vehicle type (Passenger Car, MPV, Truck) for MY1981-2027."
+ },
+ {
+  "code": "WIKI_TIMELINE",
+  "name": "Wikipedia timeline navbox templates (US/North American market)",
+  "url": "https://en.wikipedia.org/wiki/Category:Automotive_company_timeline_templates",
+  "notes": "Year-column timeline tables of each make's US/North American lineup; years cross-checked against model article infobox (model years / production) where present."
+ },
+ {
+  "code": "WIKI_TIMELINE_GLOBAL",
+  "name": "Wikipedia worldwide timeline templates + article US-sales evidence",
+  "url": "https://en.wikipedia.org/wiki/Category:Automotive_company_timeline_templates",
+  "notes": "Worldwide lineup timelines for import makes; kept only for MY<=1983 and only where the model article text states US/North American sales (evidence snippet stored)."
+ },
+ {
+  "code": "WIKI_ARTICLE",
+  "name": "Wikipedia model article infobox (American makes)",
+  "url": "https://en.wikipedia.org/",
+  "notes": "Model articles in \"<Make> vehicles\" categories (or hand-picked seed titles) for American makes; years from infobox model_years (preferred, union of all generation infoboxes) or production (calendar years as proxy). Articles whose assembly field has no US/Canada location are skipped."
+ },
+ {
+  "code": "WIKI_ARTICLE_IMPORT",
+  "name": "Wikipedia model article infobox + US-sales evidence (import makes, MY<=1983)",
+  "url": "https://en.wikipedia.org/",
+  "notes": "Import-make model articles that state US/North American sales (evidence sentence stored); years from infobox, limited to <=1983 (EPA covers 1984+). Years are production years of the model overall, not necessarily US sale years."
+ },
+ {
+  "code": "CCDB",
+  "name": "The Classic Car Database (classiccardatabase.com) postwar model listings and spec pages",
+  "url": "https://www.classiccardatabase.com/",
+  "notes": "US makes 1946-1975: per-year series, body styles and base engine/wheelbase/drive for each series. One spec page fetched per series-year."
+ },
+ {
+  "code": "WIKI_CURATED",
+  "name": "Wikipedia article statements (quote-verified)",
+  "url": "https://en.wikipedia.org/",
+  "notes": "Hand-specified facts (make changes, US-market years, removals) each backed by a quote that the build verifies is present in the cached article text."
+ },
+ {
+  "code": "WIKI_GEN_INFOBOX",
+  "name": "Wikipedia generation infoboxes (engine/body per generation)",
+  "url": "https://en.wikipedia.org/",
+  "notes": "Engine and body-style lists from each automobile infobox in the linked model articles, applied to the model years that infobox covers."
+ },
+ {
+  "code": "WIKI_US_YEARS",
+  "name": "Wikipedia article sentence stating US-market sale years",
+  "url": "https://en.wikipedia.org/",
+  "notes": "For pre-1984 imports: US sale years extracted from a sentence in the model article (sentence stored); replaces worldwide production years."
+ }
+]

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    runtime: static
+    name: car-library
+    plan: free
+    staticPublishPath: ./public
+    headers:
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=3600
